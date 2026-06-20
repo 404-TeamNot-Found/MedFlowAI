@@ -9,6 +9,8 @@ routing hundreds of communications a day.
 
 > Built by **404_Team_Not_Found**.
 
+LAUNCH: https://404-teamnot-found.github.io/MedFlowAI/
+
 ---
 
 ## 👥 Team — 404_Team_Not_Found
@@ -97,7 +99,7 @@ duplicates) is held in-memory and resets on reload — except the intro-tour
 
 ```bash
 npm install
-npm run dev      # start dev server → http://localhost:5173
+npm run dev      # start dev server → https://404-teamnot-found.github.io/MedFlowAI/
 npm run build    # production build → dist/
 npm run preview  # preview the production build
 ```
